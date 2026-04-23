@@ -1,0 +1,15 @@
+bin/
+obj/
+.vs/
+.vscode/
+.idea/
+release/
+buildcheck/
+TestResults/
+voltix-sensors.txt
+*.log
+*.user
+*.suo
+*.userprefs
+*.pfx
+*.snk
